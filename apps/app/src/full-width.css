@@ -1,0 +1,9 @@
+/*
+ * Local fork override: allow threads, compose home, settings, and tools/plugin
+ * pages to use the full available viewport width.
+ */
+.max-w-\[760px\],
+.max-w-3xl,
+.max-w-5xl {
+  max-width: none !important;
+}
