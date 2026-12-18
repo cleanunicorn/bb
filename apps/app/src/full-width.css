@@ -7,3 +7,20 @@
 .max-w-5xl {
   max-width: none !important;
 }
+
+/*
+ * Reserve right-hand gutter space in threads when the floating right rail
+ * (ThreadOutline) or pinned Thread Context card is visible so full-width
+ * messages and the composer never sit underneath them.
+ */
+:has(> [data-scroll-overlay] [data-thread-rail]:not(.hidden) [data-thread-toc])
+  > [data-page-scroll-viewport]
+  > div {
+  padding-inline-end: 3.5rem !important;
+}
+
+:has(> [data-scroll-overlay] [data-thread-context-card]:not([hidden]))
+  > [data-page-scroll-viewport]
+  > div {
+  padding-inline-end: 19.5rem !important;
+}
